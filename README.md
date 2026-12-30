@@ -2,13 +2,12 @@
 
 The website at https://soul-agri.online
 
-| Folder | Page |
+| File or folder | What it is |
 |---|---|
-| `index.html` | Home page |
-| `stage-1/` | What can each crop become? |
-| `stage-2/` | Which products leave money? |
-| `stage-3/` | What do we do with each harvest? |
+| `index.html` | Home page, sign-in and navigation |
+| `app/` | The three stages |
+| `stage-1/`, `stage-2/`, `stage-3/` | Keep old links working |
+| `config.js` | Address and public key of the team database |
+| `CNAME` | Ties the site to the domain. Do not delete |
 
-**To change a page:** edit its `index.html` and commit to `main`. GitHub Pages updates the site in a few minutes.
-
-**Do not delete `CNAME`.** It ties this site to the domain.
+People and roles are managed in the team's Supabase project.
